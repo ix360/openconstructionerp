@@ -233,7 +233,7 @@ CMD ["uvicorn", "app.main:create_app", "--factory", "--host", "0.0.0.0", "--port
 # the image ships another.
 # Pre-compiled frontend distribution bundle: eliminates the 14 GB Node build memory
 # spike during container assembly, allowing reliable builds on standard VPS/Coolify hosts.
-FROM alpine:3.20 AS frontend-build
+FROM alpine:3.24 AS frontend-build
 
 WORKDIR /build
 COPY frontend/dist /build/dist
